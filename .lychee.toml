@@ -27,6 +27,17 @@ exclude = [
   # The back-to-group links are covered by the HamClock return-path tests.
   "https://www.facebook.com/*",
   "https://m.facebook.com/*",
+  # Dead or bot-blocked addresses kept in links-manifest.md only as a
+  # historical record (its "Links tried and left out" table). The live index
+  # links their replacements; checking the record itself failed every run.
+  # Added 2026-12-14 after the December 8, 2026 report (issue 4).
+  "https://manual.kenwood.com/en_contents/search/",
+  "https://www.flexradio.com/downloads/",
+  "https://www.icomjapan.com/uploads/support/manual/IC-7300_ENG_BM_12.pdf",
+  "https://www.yaesu.com/download/",
+  "https://www.yaesu.com/support/",
+  "https://anytone.net/download",
+  "https://cqxiegu.com/zlxz",
 ]
 
 # Fragments (the #section jump links) are page-internal; lychee checks them
